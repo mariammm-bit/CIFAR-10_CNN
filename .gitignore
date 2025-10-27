@@ -1,0 +1,20 @@
+# Ignore Python virtual environment
+.venv/
+
+# Ignore VSCode settings
+.vscode/
+
+# Ignore cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore dataset folders if too large
+Data/
+Processed_test/
+
+# Ignore other large folders if not needed
+clean_repo/
+.venv/
+__pycache__/
+*.pyc
