@@ -18,3 +18,21 @@ clean_repo/
 .venv/
 __pycache__/
 *.pyc
+# Ignore virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore data and large files
+Data/
+datasets/
+*.csv
+*.mp4
+*.jpg
+*.png
+*.zip
+*.h5
+
+# Ignore system files
+.DS_Store
+Thumbs.db
